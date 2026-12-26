@@ -6,6 +6,6 @@ Comment rendre lisibles les notes de conjoncture publiées en PDF sur le Camerou
 
 Le tableau de bord les présente par grands thèmes de l'analyse conjoncturelle et permet de remonter de chaque chiffre à sa source.
 
-- [Ouvrir le tableau de bord](https://youms77.github.io/cameroon-economic-outlook/) (en français)
+- [Ouvrir le tableau de bord](https://youms77.github.io/cameroon-economic-outlook/) (en français et en anglais)
 
 Auteur : YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).

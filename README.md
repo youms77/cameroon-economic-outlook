@@ -6,6 +6,6 @@ How can economic outlook notes published as PDF files about Cameroon be made rea
 
 The dashboard presents them by the main themes of short-term economic analysis and lets readers trace each figure back to its source.
 
-- [Open the dashboard](https://youms77.github.io/cameroon-economic-outlook/) (in French)
+- [Open the dashboard](https://youms77.github.io/cameroon-economic-outlook/) (in English and French)
 
 Author: YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
