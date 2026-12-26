@@ -2,45 +2,46 @@
   "id": "cameroon-economic-outlook",
   "type": "club-session",
   "title": {
-    "fr": "Conjoncture Cameroun",
+    "fr": "Conjoncture économique du Cameroun",
     "en": "Cameroon Economic Outlook"
   },
   "summary": {
-    "fr": "La conjoncture camerounaise tirée des notes officielles, avec chaque chiffre rattaché à son document.",
+    "fr": "Tableau de bord trimestriel construit à partir des notes de conjoncture officielles, avec la source de chaque chiffre.",
     "en": "Cameroon's economic situation drawn from official notes, each figure traced to its document."
   },
   "description": {
     "fr": [
-      "Comment rendre lisibles les notes de conjoncture publiées en PDF sur le Cameroun ? Le projet transforme les publications de la DGB, de l'INS et de la BEAC en observations chiffrées rattachées à un document, une page et un extrait.",
-      "Le tableau de bord les présente par grands thèmes de l'analyse conjoncturelle et permet de remonter de chaque chiffre à sa source."
+      "Ce tableau de bord rassemble les indicateurs conjoncturels du Cameroun publiés au format PDF par la Direction générale du Budget (DGB), l'Institut national de la statistique (INS) et la Banque des États de l'Afrique centrale (BEAC). Une chaîne de traitement en Python extrait les chiffres et les rattache au document, à la page et à l'extrait d'origine.",
+      "Les indicateurs sont présentés par trimestre et par thème. L'interface est disponible en français et en anglais."
     ],
     "en": [
       "How can economic outlook notes published as PDF files about Cameroon be made readable? The project turns publications from the DGB, the INS and the BEAC into figures tied to a document, a page and an excerpt.",
       "The dashboard presents them by the main themes of short-term economic analysis and lets readers trace each figure back to its source."
     ]
   },
-  "methods": [
-    "Information extraction",
-    "Short-term economic analysis"
-  ],
-  "tools": [
-    "Python",
-    "JavaScript"
-  ],
+  "features": {
+    "fr": [
+      "Vue d'ensemble de la période",
+      "Environnement international",
+      "Activité, production et demande",
+      "Prix et inflation",
+      "Échanges extérieurs",
+      "Finances publiques",
+      "Monnaie et crédit",
+      "Consultation des notes et de la source de chaque chiffre"
+    ]
+  },
+  "methods": ["Information extraction", "Short-term economic analysis"],
+  "tools": ["Python", "JavaScript"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur unique.",
     "en": "Sole author."
   },
   "languages": {
     "report": [],
-    "app": [
-      "fr",
-      "en"
-    ]
+    "app": ["fr", "en"]
   },
   "links": {
     "repo": "https://github.com/youms77/cameroon-economic-outlook",

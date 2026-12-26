@@ -1,11 +1,28 @@
 [English version](README.md)
 
-# Conjoncture Cameroun
+# Conjoncture économique du Cameroun
 
-Comment rendre lisibles les notes de conjoncture publiées en PDF sur le Cameroun ? Le projet transforme les publications de la DGB, de l'INS et de la BEAC en observations chiffrées rattachées à un document, une page et un extrait.
+## Présentation
 
-Le tableau de bord les présente par grands thèmes de l'analyse conjoncturelle et permet de remonter de chaque chiffre à sa source.
+Ce tableau de bord rassemble les indicateurs conjoncturels du Cameroun publiés au format PDF par la Direction générale du Budget (DGB), l'Institut national de la statistique (INS) et la Banque des États de l'Afrique centrale (BEAC). Une chaîne de traitement en Python extrait les chiffres et les rattache au document, à la page et à l'extrait d'origine.
+
+Les indicateurs sont présentés par trimestre et par thème. L'interface est disponible en français et en anglais.
+
+## Contenu
+
+- Vue d'ensemble de la période
+- Environnement international
+- Activité, production et demande
+- Prix et inflation
+- Échanges extérieurs
+- Finances publiques
+- Monnaie et crédit
+- Consultation des notes et de la source de chaque chiffre
+
+## Consultation
 
 - [Ouvrir le tableau de bord](https://youms77.github.io/cameroon-economic-outlook/) (en français et en anglais)
 
-Auteur : YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
+## Auteur
+
+YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
